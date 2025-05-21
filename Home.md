@@ -1,6 +1,6 @@
 # Open Source AWE for Simulation and Control
 
-Goals of this organization:
+## Goals of this organization:
 * to support the cooperation between startups and academia
 * to develop a complete stack of simulation, estimation, optimization and control software for all major AWE concepts
 * by doing so, reduce the costs for developing the initial software stack for startups
@@ -17,6 +17,9 @@ The software projects should be developed according to the following guidelines:
 
 [[AWE Software Overview]]
 
-**MSc Thesis proposal**  
-[Modeling of a Rotating Pair of Wings for Offshore Wind Energy](https://github.com/ufechner7/KiteModels.jl/blob/main/docs/msc_thesis/MSc_Thesis_proposal.pdf)
+## MSc Thesis proposals
+- [Modeling of a Rotating Pair of Wings for Offshore Wind Energy](https://github.com/ufechner7/KiteModels.jl/blob/main/docs/msc_thesis/MSc_Thesis_proposal.pdf)
 
+## Related organizations
+- [Airborne Wind Europe](https://airbornewindeurope.org/)
+- [International Windship association](https://www.wind-ship.org/)
