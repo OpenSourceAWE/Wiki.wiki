@@ -15,7 +15,7 @@ Main [issue](https://github.com/Albatross-Kite-Transport/VortexStepMethod.jl/iss
 - Settings, logging and coordinate system transformations: [KiteUtils.jl](https://github.com/aenarete/ControlPlots.jl)
 
 ### Tutorials
-- For learning to create mechanical models with ModellingToolkit.jl, have a look at [Tethers.jl](https://github.com/ufechner7/Tethers.jl)
+- For learning to create mechanical models with [ModelingToolkit.jl](https://docs.sciml.ai/ModelingToolkit/stable/), have a look at [Tethers.jl](https://github.com/ufechner7/Tethers.jl)
 
 ### Control software
 There is the old repository [KiteControllers.jl](https://github.com/aenarete/KiteControllers.jl), but this needs to be restructured. Suggestions:
