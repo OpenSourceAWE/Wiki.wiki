@@ -18,9 +18,9 @@ Main [issue](https://github.com/Albatross-Kite-Transport/VortexStepMethod.jl/iss
 - For learning to create mechanical models with [ModelingToolkit.jl](https://docs.sciml.ai/ModelingToolkit/stable/), have a look at [Tethers.jl](https://github.com/ufechner7/Tethers.jl)
 
 ### Control software
-There is the old repository [KiteControllers.jl](https://github.com/aenarete/KiteControllers.jl), but this needs to be restructured. Suggestions:
-- split off the winch controller and move it to the package [WinchControllers.jl](https://github.com/OpenSourceAWE/WinchControllers.jl) (work-in-progress)
-- create a new repo `SimpleKiteControllers.jl`  
+- the old repository [KiteControllers.jl](https://github.com/aenarete/KiteControllers.jl), providing a flight-path controller and flight-path planner for pumping mode of operation; while the code works for the KPS4 kite model, it is somewhat outdated. It needs a lot of manual tuning if you want to use a different wing.
+- the package [WinchControllers.jl](https://github.com/OpenSourceAWE/WinchControllers.jl)
+- TODO: create a new repo `SimpleKiteControllers.jl`  
 One of the first things to implement would be a path-following controller.
 
 An alternative approach is being developed in the package [KitePredictiveControl.jl](https://github.com/Albatross-Kite-Transport/KitePredictiveControl.jl) .
