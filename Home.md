@@ -15,6 +15,8 @@ The software projects should be developed according to the following guidelines:
 
 [[AWE Model Overview]]
 
+[[AWE Optimization Overview]]
+
 [[AWE Software Overview]]
 
 ## MSc Thesis proposals
