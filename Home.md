@@ -1,4 +1,4 @@
-# Open Source AWE for Simulation and Control
+# Open Source AWE for Simulation, Optimization and Control
 
 ## Goals of this organization:
 * to support the cooperation between startups and academia
