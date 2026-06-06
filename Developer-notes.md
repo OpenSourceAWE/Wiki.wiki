@@ -45,3 +45,9 @@ All sub-projects must be listed here. Each sub-project must have its own **Proje
 RamAirKite = {path = ".."}
 ```
 Replace **RamAirKite** with the name of the main package.
+
+### The **install** script
+The install script should:
+- update the registry
+- offer a menu to select the Julia version (currently 1.11 or 1.12)
+- copy the default manifest into the active manifest and instantiate and precompile the main project and all sub-projects
