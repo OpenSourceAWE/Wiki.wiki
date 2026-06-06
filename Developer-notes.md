@@ -9,14 +9,28 @@ data (optional)
 doc
 output (optional)
 src
+examples (optional)
 test
 Project.toml
 README.md
 CHANGELOG.md
 ```
+
 The **bin** folder should contain the Bash scripts:
 ```
 run_julia
 install
 create_sys_image (optional)
 ```
+
+The **Project.toml** file should contain:
+```
+[workspace]
+projects = ["examples", "test"]
+```
+All sub-projects must be listed here. Each sub-project must have its own **Project.toml** file and refer to the main project with a line similar to:
+```
+[sources]
+RamAirKite = {path = ".."}
+```
+(Replace **RamAirKite** with the name of the main package.
