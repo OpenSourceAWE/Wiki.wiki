@@ -23,6 +23,9 @@ The software projects should be developed according to the following guidelines:
 - [Modeling of a Rotating Pair of Wings for Offshore Wind Energy](https://github.com/ufechner7/KiteModels.jl/blob/main/docs/msc_thesis/MSc_Thesis_proposal.pdf)
 - [Wake Model for Kites in Airborne Wind Energy](https://github.com/OpenSourceAWE/KiteModels.jl/blob/main/docs/msc_thesis/MSc_Thesis_proposal_Oriol.pdf)
 
+[[Developer notes]]
+- [Julia Developer Notes]
+
 ## Related organizations
 - [Airborne Wind Europe](https://airbornewindeurope.org/)
 - [International Windship association](https://www.wind-ship.org/)
