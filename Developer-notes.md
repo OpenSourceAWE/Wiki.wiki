@@ -1,5 +1,10 @@
 ## Julia developer notes
 
+### `.bashrc` file
+Add the following to your `.bashrc` file:
+```
+```
+
 ### Project structure
 
 All projects should have the following folder structure:
