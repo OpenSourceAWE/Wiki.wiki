@@ -47,6 +47,9 @@ RamAirKite = {path = ".."}
 Replace **RamAirKite** with the name of the main package.
 
 ### The **install** script
+Goal:
+- make it easy and fast to have a reproducible, working installation
+- make it possible to start Julia with **jl** and run the examples with `menu()` from the REPL
 The install script should:
 - update the registry
 - offer a menu to select the Julia version (currently 1.11 or 1.12)
