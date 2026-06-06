@@ -16,6 +16,7 @@ Manifest-v1.12.toml
 README.md
 CHANGELOG.md
 ```
+There must be NO `Manifest.toml` file, rename it to a name that contains the Julia version number as shown above. Add the `Manifest-v1.12.toml` file to `.gitignore` and put a copy of it, using the name `Manifest-v1.12.toml.default` into git.
 
 The **bin** folder should contain the Bash scripts:
 ```
