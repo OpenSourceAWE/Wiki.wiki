@@ -55,10 +55,13 @@ Goals:
 - Start Julia using a custom system image, if available
 
 ### The **install** script
-Goal:
+Goals:
 - make it easy and fast to have a reproducible, working installation
 - make it possible to start Julia with **jl** and run the examples with `menu()` from the REPL
 The install script should:
 - update the registry
 - offer a menu to select the Julia version (currently 1.11 or 1.12)
 - copy the default manifest into the active manifest and instantiate and precompile the main project and all sub-projects
+- load the packages that might trigger extra pre-compilation
+
+After running the **install** script, running the examples should not trigger any further precompilation.
