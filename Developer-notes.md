@@ -1,8 +1,12 @@
 ## Julia developer notes
 
+### Introduction
+The following suggestions are hints. Feel free to do things differently if you have a good reason.
+
 ### `.bashrc` file
 Add the following to your `.bashrc` file:
 ```
+alias jl='bin/run_julia'
 ```
 
 ### Project structure
