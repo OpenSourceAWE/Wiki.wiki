@@ -12,6 +12,7 @@ src
 examples (optional)
 test
 Project.toml
+Manifest-v1.12.toml
 README.md
 CHANGELOG.md
 ```
