@@ -8,6 +8,11 @@ Add the following to your `.bashrc` file:
 ```
 alias jl='bin/run_julia'
 ```
+Optional:
+```
+export USE_REVISE=false
+```
+(or true, depending on your preferences; should be true while developing a package, can be false for working on examples)
 
 ### Project structure
 
