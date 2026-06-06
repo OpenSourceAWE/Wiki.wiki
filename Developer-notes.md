@@ -35,4 +35,4 @@ All sub-projects must be listed here. Each sub-project must have its own **Proje
 [sources]
 RamAirKite = {path = ".."}
 ```
-(Replace **RamAirKite** with the name of the main package.
+Replace **RamAirKite** with the name of the main package.
