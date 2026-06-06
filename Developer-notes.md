@@ -1,4 +1,7 @@
 ## Julia developer notes
+
+### Project structure
+
 All projects should have the following folder structure:
 ```
 bin
