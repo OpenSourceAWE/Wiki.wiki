@@ -46,6 +46,14 @@ RamAirKite = {path = ".."}
 ```
 Replace **RamAirKite** with the name of the main package.
 
+### The **run_julia** script
+Goals:
+- Set the environment variables that are needed; while this should not be needed, often it is needed in practice
+- Set the number of threads to a reasonable value for the given project and hardware, for example, one thread per fast core
+- Load Revise (optional)
+- Load Kaimon (optional); [Kaimon](https://github.com/kahliburke/Kaimon.jl) is a server that makes development using AI tools much faster and cheaper.
+- Start Julia using a custom system image, if available
+
 ### The **install** script
 Goal:
 - make it easy and fast to have a reproducible, working installation
